@@ -51,18 +51,18 @@ Jiayang Li, **Jiarui Jiang**, Shuqing Tang, Mutao Yu, Xinyuan Song, Yang Shi*.
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/project1_robotics.jpg' alt="Cable-Driven Parallel Robot" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**Cable-Driven Parallel Robot Painting System** (绳驱动并联机器人绘画系统)
+**Cable-Driven Parallel Robot Painting System**
 
-A cable-driven parallel robot system that manipulates a brush to paint on acrylic panels. **National Innovation and Entrepreneurship Project** (国家级大学生创新创业项目).
+A cable-driven parallel robot system that manipulates a brush to paint on acrylic panels. **National Innovation and Entrepreneurship Project for College Students**.
 </div>
 </div>
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/project2_moon.png' alt="Poems in the Moon" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**Poems in the Moon** (月中诗)
+**Poems in the Moon**
 
-An interactive visualization system exploring moon imagery in classical Chinese poetry. 🏆 **Third Prize**, National Digital Art & Design Competition (数字艺术设计大赛三等奖).
+An interactive visualization system exploring moon imagery in classical Chinese poetry. 🏆 **Third Prize**, National Digital Art & Design Competition.
 </div>
 </div>
 
@@ -71,15 +71,15 @@ An interactive visualization system exploring moon imagery in classical Chinese 
 
 **Next Town**
 
-A multi-agent-driven community co-creation platform. 🏆 **Third Prize**, UXDA National Competition (UXDA 全国三等奖).
+A multi-agent-driven community co-creation platform. 🏆 **Third Prize**, UXDA National Competition.
 </div>
 </div>
 
 # 🎖 Honors and Awards
-- National Scholarship (国家奖学金)
-- First-Class Outstanding Student Scholarship, Tongji University (校级优秀学生一等奖学金)
-- Outstanding Student Cadre Award, Tongji University (校级优秀学生干部奖)
-- REGAL LLOYDS Corporate Scholarship (华高莱斯企业奖学金)
+- National Scholarship
+- First-Class Outstanding Student Scholarship, Tongji University
+- Outstanding Student Cadre Award, Tongji University
+- REGAL LLOYDS Corporate Scholarship
 
 # 📖 Educations
 - *2023.09 - 2027.06 (expected)*, B.Eng. in Computer Science and Technology (Elite Class), Tongji University, Shanghai, China.
